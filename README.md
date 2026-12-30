@@ -2,6 +2,8 @@
 
 Warm tones. Zero visual noise. - [Flynt](https://flynt-theme.github.io/flynt) for [Alacritty](https://alacritty.org).
 
+
+![Flynt dark and light](assets/screenshot.png)
 ## Install
 
 Requires Alacritty v0.13 or later (TOML configuration format).
