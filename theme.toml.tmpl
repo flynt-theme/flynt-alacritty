@@ -1,0 +1,61 @@
+---
+output: flynt-{{ .variant }}.toml
+---
+{{- $bright := "300" }}{{- if eq .variant "light" }}{{- $bright = "700" }}{{- end -}}
+[colors.primary]
+background = "{{ .bg }}"
+foreground = "{{ .tx2 }}"
+dim_foreground = "{{ .tx4 }}"
+bright_foreground = "{{ .tx }}"
+
+[colors.cursor]
+text = "{{ .bg }}"
+cursor = "{{ .amber }}"
+
+[colors.vi_mode_cursor]
+text = "{{ .bg }}"
+cursor = "{{ .clay }}"
+
+[colors.selection]
+text = "{{ .tx }}"
+background = "{{ .bg3 }}"
+
+[colors.search.matches]
+foreground = "{{ .bg }}"
+background = "{{ .amber }}"
+
+[colors.search.focused_match]
+foreground = "{{ .bg }}"
+background = "{{ .clay }}"
+
+[colors.hints.start]
+foreground = "{{ .bg }}"
+background = "{{ .amber }}"
+
+[colors.hints.end]
+foreground = "{{ .tx }}"
+background = "{{ .bg3 }}"
+
+[colors.footer_bar]
+foreground = "{{ .tx2 }}"
+background = "{{ .bg2 }}"
+
+[colors.normal]
+black = "{{ .bg2 }}"
+red = "{{ .ember }}"
+green = "{{ .moss }}"
+yellow = "{{ .amber }}"
+blue = "{{ .delft }}"
+magenta = "{{ .plum }}"
+cyan = "{{ .teal }}"
+white = "{{ .tx2 }}"
+
+[colors.bright]
+black = "{{ .bg5 }}"
+red = "{{ index (index .shades "ember") $bright }}"
+green = "{{ index (index .shades "moss") $bright }}"
+yellow = "{{ index (index .shades "amber") $bright }}"
+blue = "{{ index (index .shades "delft") $bright }}"
+magenta = "{{ index (index .shades "plum") $bright }}"
+cyan = "{{ index (index .shades "teal") $bright }}"
+white = "{{ .tx }}"
